@@ -1,0 +1,15 @@
+2026/03/25-17:21:37.044 4600 Reusing MANIFEST C:\Users\RayanAhmad-N0Names\playwright-test-automation - Copy\playwright-data\refresh\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/25-17:21:37.052 4600 Recovering log #60
+2026/03/25-17:21:37.054 4600 Reusing old log C:\Users\RayanAhmad-N0Names\playwright-test-automation - Copy\playwright-data\refresh\Default\Local Storage\leveldb/000060.log 
+2026/03/25-17:21:55.631 2760 Level-0 table #64: started
+2026/03/25-17:21:55.641 2760 Level-0 table #64: 33958 bytes OK
+2026/03/25-17:21:55.646 2760 Delete type=0 #60
+2026/03/25-17:21:55.647 2760 Compacting 4@0 + 1@1 files
+2026/03/25-17:21:55.661 2760 Generated table #65@0: 114 keys, 55653 bytes
+2026/03/25-17:21:55.662 2760 Compacted 4@0 + 1@1 files => 55653 bytes
+2026/03/25-17:21:55.665 2760 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/25-17:21:55.667 2760 Delete type=2 #53
+2026/03/25-17:21:55.667 2760 Delete type=2 #55
+2026/03/25-17:21:55.667 2760 Delete type=2 #58
+2026/03/25-17:21:55.667 2760 Delete type=2 #61
+2026/03/25-17:21:55.668 2760 Delete type=2 #64

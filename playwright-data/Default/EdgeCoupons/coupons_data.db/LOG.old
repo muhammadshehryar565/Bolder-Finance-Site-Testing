@@ -1,0 +1,6 @@
+2026/01/30-22:27:43.721 47d0 Reusing MANIFEST C:\Users\RayanAhmad-N0Names\playwright-test-automation\playwright-data\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/01/30-22:27:43.722 47d0 Recovering log #17
+2026/01/30-22:27:43.723 47d0 Reusing old log C:\Users\RayanAhmad-N0Names\playwright-test-automation\playwright-data\Default\EdgeCoupons/coupons_data.db/000017.log 
+2026/01/30-22:27:43.920 1f84 Level-0 table #22: started
+2026/01/30-22:27:43.927 1f84 Level-0 table #22: 681556 bytes OK
+2026/01/30-22:27:43.930 1f84 Delete type=0 #17

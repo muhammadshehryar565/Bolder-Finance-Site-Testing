@@ -1,0 +1,6 @@
+2026/03/25-17:23:44.117 88ec Reusing MANIFEST C:\Users\RayanAhmad-N0Names\playwright-test-automation - Copy\playwright-data\refresh\Default\IndexedDB\https_apps.powerapps.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/25-17:23:44.118 88ec Recovering log #4
+2026/03/25-17:23:44.125 88ec Reusing old log C:\Users\RayanAhmad-N0Names\playwright-test-automation - Copy\playwright-data\refresh\Default\IndexedDB\https_apps.powerapps.com_0.indexeddb.leveldb/000004.log 
+2026/03/25-17:23:46.052 88ec Level-0 table #8: started
+2026/03/25-17:23:46.070 88ec Level-0 table #8: 1886101 bytes OK
+2026/03/25-17:23:46.076 88ec Delete type=0 #4
